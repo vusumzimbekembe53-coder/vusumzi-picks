@@ -1,132 +1,159 @@
+
 const products = [
   {
-    id: 1,
-    name: 'Aura Modern Stainless Steel Kettle',
-    price: 450,
-    model: '/kettle.glb',
-    description: 'Sleek stovetop kettle crafted from high-grade stainless steel with an ergonomic handle for smooth pouring.',
-    features: ['Stain-resistant finish', 'Rapid heating base', 'Heat-resistant ergonomic handle', 'Durable build']
-  },
-  {
-    id: 2,
-    name: 'Matte Plastic Jug',
-    price: 85,
-    model: '/Jug.glb',
-    description: 'Lightweight and durable plastic pitcher designed for daily kitchen and dining use.',
-    features: ['BPA-free material', 'Easy-pour spout', 'Comfort-grip handle', '1.5L capacity']
+    id: 16,
+    name: '3 Seater Sofa',
+    category: 'sofa',
+    price: 8320,
+    model: '/newsofa.glb',
+    description:
+      'A three-seater sofa designed to provide comfortable seating and bring a welcoming feel to your living space.',
+    features: [
+      'Three-seat design',
+      'Suitable for living-room seating',
+      'Designed for everyday living',
+    ],
   },
   {
     id: 3,
     name: 'Prism Coffee Table',
-    price: 990,
+    category: 'table',
+    price: 2990,
     model: '/TABLE.glb',
-    description: 'A contemporary centerpiece featuring clean geometric lines and a sturdy, polished frame.',
-    features: ['Modern geometric frame', 'Easy to clean surface', 'Sturdy center weight distribution']
+    description:
+      'A contemporary centerpiece featuring clean geometric lines and a sturdy, polished frame.',
+    features: [
+      'Modern geometric frame',
+      'Easy-to-clean surface',
+      'Designed as a stylish living-room centerpiece',
+    ],
   },
   {
     id: 4,
     name: 'Wooden Chair',
+    category: 'chair',
     price: 850,
     model: '/chair.glb',
-    description: 'Minimalist wooden dining chair designed with contoured back support for everyday comfort.',
-    features: ['Solid wood construction', 'Smooth satin finish', 'Ergonomic backrest support']
-  },
-  {
-    id: 5,
-    name: '2-Seater Comfortable Sofa',
-    price: 2450,
-    model: '/Sofa.glb',
-    description: 'Plush 2-seater couch upholstered in soft fabric, ideal for living rooms or home offices.',
-    features: ['High-density foam cushions', 'Durable fabric upholstery', 'Compact 2-person footprint']
+    description:
+      'A minimalist wooden dining chair designed with a contoured backrest for everyday seating.',
+    features: [
+      'Minimalist wooden design',
+      'Contoured backrest',
+      'Suitable for dining and everyday use',
+    ],
   },
   {
     id: 6,
     name: 'Side Coffee Table',
+    category: 'table',
     price: 950,
     model: '/smalltable.glb',
-    description: 'Compact wooden accent table perfect as a bedside or sofa-side companion.',
-    features: ['Space-saving design', 'Solid wood legs', 'Versatile multi-room use']
+    description:
+      'A compact accent table that fits beautifully beside a sofa or next to your bed.',
+    features: [
+      'Space-saving design',
+      'Suitable for living rooms and bedrooms',
+      'Versatile everyday use',
+    ],
   },
   {
     id: 7,
     name: 'Classic Wooden Dining Chair',
+    category: 'chair',
     price: 890,
     model: '/WoodChair.glb',
-    description: 'Traditional wood-carved chair showcasing natural grain patterns and a reinforced leg frame.',
-    features: ['Natural grain finish', 'Reinforced joinery', 'Classic aesthetic']
-  },
-  {
-    id: 8,
-    name: 'Modern Accent Chair',
-    price: 920,
-    model: '/chair2.glb',
-    description: 'Contemporary accent chair built with a sculpted back support for stylish seating.',
-    features: ['Modern design profile', 'Lightweight structure', 'Sturdy build']
-  },
-  {
-    id: 9,
-    name: 'Nordic Wooden Dining Chair',
-    price: 880,
-    model: '/Chairwood.glb',
-    description: 'Scandinavian-inspired wooden dining chair with curved back support and tapered legs.',
-    features: ['Scandinavian styling', 'Tapered legs', 'Smooth curved backrest']
+    description:
+      'A traditional wooden dining chair with a timeless design that brings warmth and character to your dining space.',
+    features: [
+      'Classic wooden design',
+      'Timeless appearance',
+      'Suitable for dining spaces',
+    ],
   },
   {
     id: 10,
     name: 'Modular Sectional Sofa',
-    price: 3200,
+    category: 'sofa',
+    price: 13200,
     model: '/sofas.glb',
-    description: 'Spacious sectional couch ensemble offering generous seating for living room spaces.',
-    features: ['Multi-seat configuration', 'Deep cushioned seating', 'Heavy-duty upholstery']
+    description:
+      'A spacious sectional sofa designed to create a comfortable and inviting gathering space in your living room.',
+    features: [
+      'Generous seating arrangement',
+      'Designed for relaxed lounging',
+      'Ideal for larger living spaces',
+    ],
   },
   {
     id: 11,
-    name: 'Industrial Metal Tool Box',
+    name: 'Industrial Wood Storage Box',
+    category: 'storage',
     price: 650,
     model: '/toolbox.glb',
-    description: 'Rugged steel utility chest with heavy-duty latches for organizing tools and hardware.',
-    features: ['Heavy-gauge steel construction', 'Secure double-latch closure', 'Reinforced carrying handle']
+    description:
+      'An industrial-inspired wooden storage box designed to help organise household or workspace essentials.',
+    features: [
+      'Practical storage space',
+      'Industrial-inspired design',
+      'Suitable for home or workspace use',
+    ],
   },
   {
     id: 12,
     name: 'Minimalist Waste Bin',
-    price: 180,
+    category: 'home-accessory',
+    price: 280,
     model: '/Bin.glb',
-    description: 'Sleek, low-profile bin suitable for study rooms, offices, or bathrooms.',
-    features: ['Compact design', 'Durable shell', 'Easy to empty and wipe clean']
+    description:
+      'A simple, low-profile waste bin that fits neatly into bedrooms, offices, bathrooms and other everyday spaces.',
+    features: [
+      'Compact design',
+      'Suitable for different rooms',
+      'Easy to empty and clean',
+    ],
   },
   {
     id: 13,
     name: 'Compact Wooden Stool',
+    category: 'chair',
     price: 380,
     model: '/Bangstool.glb',
-    description: 'Versatile low wooden stool that serves as extra seating or a side pedestal.',
-    features: ['Solid wood top', 'Stable 4-leg support', 'Multi-purpose function']
+    description:
+      'A versatile wooden stool that works as extra seating or a practical accent piece around your home.',
+    features: [
+      'Compact wooden design',
+      'Additional seating option',
+      'Versatile everyday use',
+    ],
   },
   {
     id: 14,
     name: 'Vintage Wooden Storage Dresser',
+    category: 'storage',
     price: 1850,
     model: '/dresser.glb',
-    description: 'Classic wooden storage dresser featuring smooth-gliding drawers and top display surface.',
-    features: ['Multiple pull-out drawers', 'Spacious top surface', 'Rich wood grain aesthetic']
+    description:
+      'A vintage-inspired wooden dresser that combines practical storage with a timeless look for your home.',
+    features: [
+      'Drawer-style storage',
+      'Useful top display surface',
+      'Classic wooden appearance',
+    ],
   },
   {
     id: 15,
     name: 'Rustic Wooden Storage Barrel',
+    category: 'storage',
     price: 720,
     model: '/BAREL.glb',
-    description: 'Decorative rustic wooden barrel ideal for rustic home interiors and display accents.',
-    features: ['Authentic timber craft', 'Reinforced metal banding', 'Decorative rustic charm']
+    description:
+      'A rustic wooden barrel that adds character to your interior and can be used as a decorative accent.',
+    features: [
+      'Rustic wooden appearance',
+      'Distinctive barrel design',
+      'Decorative interior accent',
+    ],
   },
-  {
-    id: 16,
-    name: 'Cast Iron Kettlebell (4 lbs)',
-    price: 320,
-    model: '/4Pounds.glb',
-    description: 'Precision 4-pound fitness weight for light conditioning, toning, and home workouts.',
-    features: ['Wide ergonomic handle', 'Flat non-slip base', 'Durable enamel finish']
-  }
 ];
 
 export default products;

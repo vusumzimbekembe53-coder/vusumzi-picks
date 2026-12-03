@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 
@@ -11,30 +12,31 @@ const Footer = () => {
     if (!email.trim()) return
 
     // Frontend demonstration only.
-    // Connect to your backend to save real subscribers.
+    // Connect this to your backend to save subscribers.
     setSubscribe(true)
   }
 
   return (
-    <footer className="bg-[#f8f7f6] text-[#1A1918]">
+    <footer className="bg-[#F5F3EB] text-[#333C32]">
 
-      {/* Newsletter Section */}
-      <section className="text-center px-6 py-16">
-        <h2 className="text-2xl md:text-3xl font-bold uppercase max-w-3xl mx-auto leading-tight">
-          Elevating Interiors Through Digital Craftsmanship and Modern Design.
+      {/* Newsletter */}
+      <section className="px-6 py-16 md:py-20 text-center">
+        <p className="text-[#66715A] text-sm uppercase tracking-[0.2em] mb-4">
+          Stay in touch
+        </p>
+
+        <h2 className="font-serif text-3xl md:text-4xl max-w-2xl mx-auto leading-tight">
+          A little inspiration for your home.
         </h2>
 
-        <h3 className="uppercase font-bold mt-6 mb-3">
-          Stay Inspired.
-        </h3>
-
-        <p className="font-serif text-gray-600 max-w-xl mx-auto">
-          Subscribe for exclusive releases, 3D room showcases, and design updates.
+        <p className="text-[#666B60] max-w-lg mx-auto mt-4 leading-relaxed">
+          Sign up to hear about new furniture, fresh ideas, and pieces
+          we're excited to share with you.
         </p>
 
         <form
           onSubmit={handleSubscribe}
-          className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-6 max-w-lg mx-auto"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-8 max-w-lg mx-auto"
         >
           <input
             type="email"
@@ -43,90 +45,101 @@ const Footer = () => {
               setEmail(e.target.value)
               setSubscribe(false)
             }}
-            placeholder="Enter Your Email"
+            placeholder="Your email address"
             aria-label="Email address"
             required
-            className="w-full sm:flex-1 border border-gray-300 rounded-2xl py-3 px-5 bg-white outline-none focus:border-purple-500"
+            className="w-full sm:flex-1 border border-[#A8AA91] rounded-md py-3 px-4 bg-white text-[#333C32] outline-none focus:border-[#66715A]"
           />
 
           <button
             type="submit"
-            className="w-full sm:w-auto cursor-pointer font-bold uppercase text-white bg-[#1A1918] px-6 py-3 rounded-2xl hover:bg-purple-900 transition-colors duration-300"
+            className="w-full sm:w-auto cursor-pointer bg-[#66715A] text-white px-7 py-3 rounded-md hover:bg-[#333C32] transition-colors duration-300"
           >
             {subscribe ? 'Subscribed ✓' : 'Subscribe'}
           </button>
         </form>
 
         {subscribe && (
-          <p className="text-sm text-green-700 mt-3" role="status">
-            Thank you for your interest!
+          <p className="text-sm text-[#66715A] mt-3" role="status">
+            Thank you! We're glad to have you here.
           </p>
         )}
       </section>
 
       {/* Footer Navigation */}
-      <div className="border-t border-gray-300">
+      <div className="border-t border-[#D8D8CC]">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 px-6 md:px-12 py-12 max-w-7xl mx-auto">
 
           {/* Brand */}
           <div className="text-center sm:text-left">
             <Link
               to="/"
-              className="inline-block font-bold uppercase text-xl tracking-wide hover:text-purple-700 transition-colors"
+              className="inline-block font-serif text-2xl tracking-wide text-[#333C32] hover:text-[#66715A] transition-colors"
             >
-              Vusumzi Picks
+              Vusumzipicks.
             </Link>
 
-            <p className="text-sm text-gray-600 mt-4 leading-relaxed max-w-sm mx-auto sm:mx-0">
-              Elevating interiors through digital craftsmanship and modern design.
-              Crafting functional art for modern spaces.
+            <p className="text-sm text-[#666B60] mt-4 leading-relaxed max-w-sm mx-auto sm:mx-0">
+              Furniture and thoughtful pieces for everyday living.
+              Helping you create a home that feels like yours.
             </p>
 
-            <p className="text-[#2A2A2D] text-xs mt-6">
-              © {new Date().getFullYear()} Vusumzi Picks. All rights reserved.
+            <p className="text-xs text-[#666B60] mt-6">
+              © {new Date().getFullYear()} Vusumzipicks. All rights reserved.
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="text-center sm:text-left">
-            <h3 className="font-bold uppercase mb-4">
-              Quick Navigation
+            <h3 className="font-semibold uppercase tracking-wider text-sm mb-5">
+              Explore
             </h3>
 
-            <nav className="flex flex-col gap-3 text-sm font-medium">
-              <Link to="/" className="hover:text-purple-600 transition-colors">
+            <nav className="flex flex-col gap-3 text-sm text-[#666B60]">
+              <Link to="/" className="hover:text-[#66715A] transition-colors">
                 Home
               </Link>
 
-              <Link to="/shop" className="hover:text-purple-600 transition-colors">
+              <Link to="/shop" className="hover:text-[#66715A] transition-colors">
                 Shop
               </Link>
 
-              <Link to="/about" className="hover:text-purple-600 transition-colors">
+              <Link to="/about" className="hover:text-[#66715A] transition-colors">
                 Our Story
               </Link>
 
-              <Link to="/contact" className="hover:text-purple-600 transition-colors">
+              <Link to="/contact" className="hover:text-[#66715A] transition-colors">
                 Contact
               </Link>
 
-              <Link to="/cart" className="hover:text-purple-600 transition-colors">
+              <Link to="/cart" className="hover:text-[#66715A] transition-colors">
                 Shopping Cart
               </Link>
             </nav>
           </div>
 
-          {/* Customer Support */}
+          {/* Customer Care */}
           <div className="text-center sm:text-left">
-            <h3 className="font-bold uppercase mb-4">
-              Customer Care
+            <h3 className="font-semibold uppercase tracking-wider text-sm mb-5">
+              Here to Help
             </h3>
 
-            <div className="flex flex-col gap-3 text-sm text-gray-600">
-              <p>Shipping & Delivery</p>
-              <p>Returns & Exchanges</p>
-              <p>Care & Maintenance Guide</p>
-              <p>Frequently Asked Questions</p>
+            <div className="flex flex-col gap-3 text-sm text-[#666B60]">
+              <Link to="/shipping" className="hover:text-[#66715A] transition-colors">
+                Shipping & Delivery
+              </Link>
+
+              <Link to="/returns" className="hover:text-[#66715A] transition-colors">
+                Returns & Exchanges
+              </Link>
+
+              <Link to="/care-guide" className="hover:text-[#66715A] transition-colors">
+                Care & Maintenance
+              </Link>
+
+              <Link to="/faq" className="hover:text-[#66715A] transition-colors">
+                Frequently Asked Questions
+              </Link>
             </div>
           </div>
 
@@ -134,8 +147,8 @@ const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="bg-[#1A1918] text-white text-center text-xs py-5 px-4">
-        Designed for modern living. Crafted with intention.
+      <div className="bg-[#333C32] text-[#F5F3EB] text-center text-xs tracking-wide py-5 px-4">
+        Made for everyday living. Chosen with care.
       </div>
 
     </footer>
