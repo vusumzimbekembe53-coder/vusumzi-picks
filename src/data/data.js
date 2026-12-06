@@ -33,7 +33,7 @@ const products = [
     name: 'Wooden Chair',
     category: 'chair',
     price: 850,
-    model: '/chair.glb',
+    model: '/WoodChair.glb', 
     description:
       'A minimalist wooden dining chair designed with a contoured backrest for everyday seating.',
     features: [
@@ -42,20 +42,7 @@ const products = [
       'Suitable for dining and everyday use',
     ],
   },
-  {
-    id: 6,
-    name: 'Side Coffee Table',
-    category: 'table',
-    price: 950,
-    model: '/smalltable.glb',
-    description:
-      'A compact accent table that fits beautifully beside a sofa or next to your bed.',
-    features: [
-      'Space-saving design',
-      'Suitable for living rooms and bedrooms',
-      'Versatile everyday use',
-    ],
-  },
+  
   {
     id: 7,
     name: 'Classic Wooden Dining Chair',
@@ -126,20 +113,7 @@ const products = [
       'Versatile everyday use',
     ],
   },
-  {
-    id: 14,
-    name: 'Vintage Wooden Storage Dresser',
-    category: 'storage',
-    price: 1850,
-    model: '/dresser.glb',
-    description:
-      'A vintage-inspired wooden dresser that combines practical storage with a timeless look for your home.',
-    features: [
-      'Drawer-style storage',
-      'Useful top display surface',
-      'Classic wooden appearance',
-    ],
-  },
+  
   {
     id: 15,
     name: 'Rustic Wooden Storage Barrel',
